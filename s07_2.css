@@ -1,0 +1,24 @@
+/* Khung lưới */
+.grid {
+    width: 600px;
+    border: 2px solid #000;
+
+    display: flex;        /* bật flexbox */
+    flex-wrap: wrap;      /* cho phép xuống dòng */
+    gap: 10px;            /* khoảng cách giữa các ô */
+    padding: 10px;
+}
+
+/* Các ô */
+.item {
+    width: calc(25% - 10px);   /* mỗi ô chiếm 1/4 hàng */
+    height: 80px;
+    background-color: #4caf50;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
